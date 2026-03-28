@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100vh;
+  width: 100vw;
+  color: white;
+}
+
+.container {
+  height: 85%;
+  width: 100%;
+  display: flex;
+  padding: 5vh 5vw;
+  background-color: #1a1a1a;
+}
+
+#left {
+  width: 45%;
+  height: 100%;
+  /* background-color: red; */
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: top;
+  object-fit: cover;
+}
+
+#right {
+  width: 55%;
+  height: 80%;
+  background-color: #161616;
+  padding: 10px 20px;
+}
+
+#right #maintitle {
+  font-size: 30px;
+  margin-bottom: 30px;
+}
+
+#right .songcard {
+  display: flex;
+  margin-top: 10px;
+  align-items: center;
+  justify-content: space-around;
+  margin-bottom: 40px;
+  width: 100%;
+  border-bottom: 1px solid #fff;
+}
+
+.songcard:hover {
+  background: #3a3a3a;
+}
+
+.songcard img {
+  width: 50px;
+  height: 50px;
+  margin-right: 20px;
+}
+
+.songcard h2 {
+  font-size: 20px;
+}
+
+.songcard p {
+  font-size: 14px;
+}
+
+#bottom {
+  height: 15%;
+  background-color: #010101;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 0;
+}
+
+.backward,
+.play,
+.forward {
+  background-color: rgb(255, 255, 255);
+  margin-right: 10px;
+  border-radius: 25%;
+  box-shadow: 0 0 10px 1px rgba(0, 0, 0, 0.3);
+}
+
+.backward,
+.play,
+.forward i {
+  color: black;
+}
+
+.backward:hover,
+.play:hover,
+.forward:hover {
+  background-color: #818181a1;
+}
+
+@media screen and (max-width: 450px) {
+  .container {
+    flex-direction: column;
+  }
+
+  #left {
+    margin-bottom: 20px;
+  }
+  .right {
+    padding: 20px 0px;
+  }
+
+  #right .songcard {
+    flex-direction: column;
+    padding: 20px 0;
+  }
+}
